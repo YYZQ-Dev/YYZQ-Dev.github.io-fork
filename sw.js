@@ -20,22 +20,15 @@ const PRECACHE_LIST = [
   "./js/hux-blog.min.js",
   "./js/snackbar.js",
   "./img/icon_wechat.png",
-  "./img/avatar-hux.jpg",
-  "./img/home-bg.jpg",
-  "./img/404-bg.jpg",
   "./css/hux-blog.min.css",
-  "./css/new-site-link.css",
-  "./fonts/jetbrains-mono-400.ttf",
   "./css/bootstrap.min.css"
-  // "//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css",
-  // "//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/fonts/fontawesome-webfont.woff2?v=4.6.3",
-  // "//cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.6/fastclick.min.js"
+  // Add your own avatar / header images here, e.g. "./img/avatar.jpg".
+  // Keep this list small: every entry is installed on first visit.
 ]
+// Only intercept requests to this site's own origin.
+// Add extra hosts here only if you intentionally want them cached offline.
 const HOSTNAME_WHITELIST = [
-  self.location.hostname,
-  "huxpro.github.io",
-  "yanshuo.io",
-  "cdnjs.cloudflare.com"
+  self.location.hostname
 ]
 const DEPRECATED_CACHES = ['precache-v1', 'runtime', 'main-precache-v1', 'main-runtime']
 
