@@ -4,11 +4,10 @@ This is where I write about technology, design, and everyday life.
 
 ##### About me
 
-- A few lines about yourself
-- What you are working on and what interests you
+- I'm a third-year university student. I write code, and write down my own thoughts now and then.
+- Lately I've been building this blog, and getting ready for my final exams.
 
 ##### Contact
 
-- Email: [you@example.com](mailto:you@example.com)
+- Email: [3014732944@qq.com](mailto:3014732944@qq.com)
 
-> Tip: edit `_includes/about/zh.md` and `_includes/about/en.md` to change the About page.

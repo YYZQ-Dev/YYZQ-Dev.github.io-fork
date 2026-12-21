@@ -4,11 +4,10 @@
 
 ##### 关于我
 
-- 在这里写几行自我介绍
-- 说说你正在做什么、对什么感兴趣
+- 我是一名大三学生，平时写代码，也写点自己的东西。
+- 最近在搭这个博客，顺便准备一下期末考试。
 
 ##### 联系方式
 
-- 邮箱：[you@example.com](mailto:you@example.com)
+- 邮箱：[3014732944@qq.com](mailto:you@example.com)
 
-> 提示：直接编辑 `_includes/about/zh.md` 和 `_includes/about/en.md` 即可修改「关于」页面。
