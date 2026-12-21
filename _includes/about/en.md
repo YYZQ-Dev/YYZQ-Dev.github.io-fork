@@ -9,5 +9,5 @@ This is where I write about technology, design, and everyday life.
 
 ##### Contact
 
-- Email: [3014732944@qq.com](mailto:3014732944@qq.com)
+- Email: <3014732944@qq.com>
 
